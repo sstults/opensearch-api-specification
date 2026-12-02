@@ -11,7 +11,7 @@ paths:
       tags:
         - CAT
       x-version-added: '1.0'
-      description: Returns help for the Cat APIs.
+      description: Returns help for the Cat APIs (CI repro).
       externalDocs:
         url: https://docs.opensearch.org/latest/api-reference/cat/index/
       responses:
